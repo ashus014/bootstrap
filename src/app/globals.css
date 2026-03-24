@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --muted: #71717a;
+  --border: rgba(255,255,255,0.06);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Prism.js code block - ray.so style colors */
+.code-preview code {
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  letter-spacing: 0.01em;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #d1d5db;
+}
+
+.token.keyword {
+  color: #f472b6;
+}
+
+.token.class-name,
+.token.function {
+  color: #86efac;
+}
+
+.token.string,
+.token.char {
+  color: #fde047;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant {
+  color: #93c5fd;
+}
+
+.token.selector,
+.token.attr-name {
+  color: #c4b5fd;
+}
+
+.token.operator,
+.token.entity,
+.token.url {
+  color: #d1d5db;
+}
+
+.token.atrule,
+.token.attr-value {
+  color: #86efac;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #fbbf24;
+}
+
+/* Hide textarea scrollbar in code editor overlay */
+.code-editor-overlay::-webkit-scrollbar {
+  display: none;
+}
+.code-editor-overlay {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* When editor hits viewport cap and scrolls — thin visible bar for discoverability */
+.code-editor-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.code-editor-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.code-editor-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 3px;
+}
+.code-editor-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+  overscroll-behavior: contain;
+}
+
+/* Optional: horizontal scroll in editor without a visible bar (page scrolls vertically) */
+.code-editor-overlay-x::-webkit-scrollbar {
+  display: none;
+}
+.code-editor-overlay-x {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
